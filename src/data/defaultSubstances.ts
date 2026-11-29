@@ -4,9 +4,8 @@ import type { Substance } from '../types';
  * Seed substances. Phase timings (onset/comeup/peak/comedown/tail, in
  * minutes) describe a typical hours-scale trip arc; the "from" value is
  * interpolated towards the "till" value as the logged dose goes from light
- * to heavy. Dose thresholds and afterglow/tolerance days are harm-reduction
- * heuristics, not medical advice — all are editable per substance in
- * Settings.
+ * to heavy. Dose thresholds and afterglow/tolerance days are fixed
+ * harm-reduction heuristics, not medical advice — not user-editable.
  */
 
 // Mushrooms and truffles: 1h Wirkungseintritt, 4h Wirkdauer, 1h Nachwirkung
@@ -39,8 +38,8 @@ export const defaultSubstances: Substance[] = [
     order: 0,
     defaultUnit: 'g',
     ...psilocybinPhases,
-    // Low 0.5-1.5g, Medium 1.5-2.5g, High 2.5-3.5g, Ultra High 3.5-5g, Heroic 5g+.
-    doseThresholds: { low: 0.5, medium: 1.5, high: 2.5, ultraHigh: 3.5, heroic: 5 },
+    // Low 0.5-1.5g, Medium 1.6-2.5g, High 2.6-3.5g, Ultra High 3.6-4.9g, Heroic 5g+.
+    doseThresholds: { low: 0.5, medium: 1.6, high: 2.6, ultraHigh: 3.6, heroic: 5 },
     mentalAfterglowDays: 1,
     toleranceResetDays: 14,
     builtin: true,
