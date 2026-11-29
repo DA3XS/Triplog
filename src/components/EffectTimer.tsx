@@ -73,6 +73,10 @@ export function EffectTimer({ trip, substance }: Props) {
           Verstrichen{' '}
           <span className="font-medium tabular-nums text-black/70 dark:text-white/70">{hms(elapsed)}</span>
         </div>
+        <div>
+          Ende{' '}
+          <span className="font-medium tabular-nums text-black/70 dark:text-white/70">{formatTime(b.comedownEnd)}</span>
+        </div>
       </div>
     </div>
   );
